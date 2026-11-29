@@ -1,0 +1,185 @@
+{
+  "created_utc": "2026-11-29T21:05:26.529130+00:00",
+  "files": [
+    {
+      "path": "experiments/lecture_01/M3a.txt",
+      "bytes": 7020,
+      "sha256": "055dc74546279be55ca9faa82e457ae91482c02c4a0616e35d05bb612743036e"
+    },
+    {
+      "path": "experiments/lecture_01/M3a_full_response.txt",
+      "bytes": 8995,
+      "sha256": "36a5192a67f934d4a6ec028febacd4ddfd63fe68d2396ce5e4caf5a78bafebc9"
+    },
+    {
+      "path": "experiments/lecture_01/M3b.txt",
+      "bytes": 7137,
+      "sha256": "759e67b80db2124529e964eef345649280abafdf64a73bbd6662400becc6b465"
+    },
+    {
+      "path": "experiments/lecture_01/M3b_check.txt",
+      "bytes": 33361,
+      "sha256": "108779a1c2c7213df8d905e545bafd8e7d2335bff02c255fa22af65e482f0c71"
+    },
+    {
+      "path": "experiments/lecture_01/claims_m3a.json",
+      "bytes": 21252,
+      "sha256": "c96c4acacae333a18fc3427145ddc0e04b80278d68ff81f36c7e83e533b26264"
+    },
+    {
+      "path": "experiments/lecture_01/claims_m3b.json",
+      "bytes": 21252,
+      "sha256": "c96c4acacae333a18fc3427145ddc0e04b80278d68ff81f36c7e83e533b26264"
+    },
+    {
+      "path": "experiments/lecture_01/notes.txt",
+      "bytes": 346,
+      "sha256": "75816c214304eb9ce40a8d763c9ae51fe106a172074abc3fb09d819c0c9c06ba"
+    },
+    {
+      "path": "experiments/lecture_01/reference_selected.json",
+      "bytes": 18699,
+      "sha256": "d0d1b5602ca5c8482b77121cf4c94992df65a0ed30784408201af701c7bf29a5"
+    },
+    {
+      "path": "experiments/lecture_01/Алгоритм двунаправленного поиска в ширину.docx",
+      "bytes": 17204,
+      "sha256": "1cc594298e2844a68b9393e5b27408a3ad6022562d5e98603847ddb1e3d92e5c"
+    },
+    {
+      "path": "experiments/lecture_02/M3a.txt",
+      "bytes": 8092,
+      "sha256": "a4f63ff574ea2b4374a0923c19a3fdcf504b63d23d1570644347a30bc01e2501"
+    },
+    {
+      "path": "experiments/lecture_02/M3a_full_response.txt",
+      "bytes": 9976,
+      "sha256": "49689aceae96099ce40eeaa1d209f0fd97b04b9ebb802e065ef878addcf289d2"
+    },
+    {
+      "path": "experiments/lecture_02/M3b.txt",
+      "bytes": 8099,
+      "sha256": "0c45609bc2c727a8a3617147e8d220f2780fcefed08daeb1f359821f66f671a8"
+    },
+    {
+      "path": "experiments/lecture_02/M3b_check.txt",
+      "bytes": 36364,
+      "sha256": "ee86deb51440ed5c369c70448e0c0db190122cd42008f056934cb24580bd782a"
+    },
+    {
+      "path": "experiments/lecture_02/claims_m3a.json",
+      "bytes": 22604,
+      "sha256": "d2f67556eb4fcfc657a24b00342acd870760dc849397986ce3c3c17548e51eee"
+    },
+    {
+      "path": "experiments/lecture_02/claims_m3b.json",
+      "bytes": 22620,
+      "sha256": "b3114272f2abaf045b18c34ebd6bf24158a6bfbfcf2ac542529e03b4a0eb1a46"
+    },
+    {
+      "path": "experiments/lecture_02/notes.txt",
+      "bytes": 346,
+      "sha256": "038fdb5b8269dc5e4207cbe9cf8b35b526c89be2f7fa53586d1c882fd2ab8845"
+    },
+    {
+      "path": "experiments/lecture_02/reference_selected.json",
+      "bytes": 20029,
+      "sha256": "56362da9da4dff326be954fef9b1481a455cd79e93157dc76f7a3853d4416d6c"
+    },
+    {
+      "path": "experiments/lecture_02/Алгоритм Дейкстры.docx",
+      "bytes": 17979,
+      "sha256": "73a3811371fe21f3e31585e98493dd58ed4e8e170e0a6fb7970d44fa3056e5f9"
+    },
+    {
+      "path": "experiments/lecture_03/M3a.txt",
+      "bytes": 8811,
+      "sha256": "cb6f44ead237019fde68237c021c804265d0f499ed5624c4e38aa717c1e5e744"
+    },
+    {
+      "path": "experiments/lecture_03/M3a_full_response.txt",
+      "bytes": 10796,
+      "sha256": "610e7b0e7a3f30e1fded22d3f5abfe174d84bf8bf13378555ef4a92234470564"
+    },
+    {
+      "path": "experiments/lecture_03/M3b.txt",
+      "bytes": 8566,
+      "sha256": "8a7a58822ada597da3eee30c12c4db61f5eb2dc524bd014ea23e059498877a7e"
+    },
+    {
+      "path": "experiments/lecture_03/M3b_check.txt",
+      "bytes": 38123,
+      "sha256": "cf81cbd853724a673242403a7ef0c2ea31830039c4676db240ac6464b20f3227"
+    },
+    {
+      "path": "experiments/lecture_03/claims_m3a.json",
+      "bytes": 33312,
+      "sha256": "ee7f7ba8b43a8b07343ddc1c775bedd24bdb82c8091e0623da24fd2daff8d332"
+    },
+    {
+      "path": "experiments/lecture_03/claims_m3b.json",
+      "bytes": 33142,
+      "sha256": "98ad92ffae1f04325ad84da44c8e2de2599ee2dc1ab477ad4c56aa0e57f26094"
+    },
+    {
+      "path": "experiments/lecture_03/notes.txt",
+      "bytes": 348,
+      "sha256": "477e78f6e626d516177bcfdb5da1862f1a4706ae1539712f0a42451f4007454f"
+    },
+    {
+      "path": "experiments/lecture_03/reference_selected.json",
+      "bytes": 37896,
+      "sha256": "211a0995aa3c4b831e026f1364fe3dfffb9d57559ffe3bb8a3e2e3ccdd35817f"
+    },
+    {
+      "path": "experiments/lecture_03/Алгоритм A.docx",
+      "bytes": 19543,
+      "sha256": "7f226122409ba715afcd88233385c0adfd905f4edd495bf17d41b547f3739df7"
+    },
+    {
+      "path": "experiments/lecture_04/M3a.txt",
+      "bytes": 7101,
+      "sha256": "13cd30e28db0508ec2f4aaf311930c9bbe6cbed55aa09ac4f292224efccfecac"
+    },
+    {
+      "path": "experiments/lecture_04/M3a_full_response.txt",
+      "bytes": 9409,
+      "sha256": "7822c053e9aa756ae84485f4653ed174adabb0c0c77788bf4e7ac61da4b93009"
+    },
+    {
+      "path": "experiments/lecture_04/M3b.txt",
+      "bytes": 7055,
+      "sha256": "82bb1c2d3d1f2e2dfd185d5534202956b838c08e66f59f4f00c0e40dab27564f"
+    },
+    {
+      "path": "experiments/lecture_04/M3b_check.txt",
+      "bytes": 32941,
+      "sha256": "0974e5301aeb4722e219df2f958bdc272fbdec9aa83b37bfd1a5229f13b61472"
+    },
+    {
+      "path": "experiments/lecture_04/claims_m3a.json",
+      "bytes": 24626,
+      "sha256": "2775e80702773ae994df4da133e905a138ab50952f281393f5293720baacd20f"
+    },
+    {
+      "path": "experiments/lecture_04/claims_m3b.json",
+      "bytes": 24580,
+      "sha256": "74ae51dd157af5ec3f936de086f024a5652365d10885b65ffb1020949064ad47"
+    },
+    {
+      "path": "experiments/lecture_04/notes.txt",
+      "bytes": 346,
+      "sha256": "679ee0d085a7e2029706abccfb33fb092ae72fe8e5d735ab30f92f98982771d2"
+    },
+    {
+      "path": "experiments/lecture_04/reference_selected.json",
+      "bytes": 26182,
+      "sha256": "7a2ecff5cdf504b041de41c158ad1aa5480bacb1e7117967d8b6f41a081a0ea0"
+    },
+    {
+      "path": "experiments/lecture_04/Алгоритм поиска в глубину.docx",
+      "bytes": 16279,
+      "sha256": "4ccc4b7eb9bf84312e7d35662d7eb2197d2651a14973a06e0353495c07534af8"
+    }
+  ]
+}
