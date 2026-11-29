@@ -2,3 +2,9 @@ python-docx
 pytest
 razdel
 scikit-learn
+numpy
+scipy
+torch
+transformers
+sentencepiece
+protobuf

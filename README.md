@@ -158,13 +158,41 @@ $$F1 = 2 \cdot \frac{Precision \cdot Recall}{Precision + Recall}$$
 
 ## Установка
 
-Для работы требуется Python 3.10 или новее.
+Для установки рекомендуется Python 3.12 и отдельное виртуальное окружение.
+Совместимость других версий Python зависит от доступности сборок PyTorch
+и остальных зависимостей. При ошибке `No matching distribution found for torch`
+проверьте версию Python и используйте Python 3.12.
 
-Установите зависимости:
+В Fedora при необходимости установите Python 3.12:
 
 ```bash
-pip install -r requirements.txt
+sudo dnf install python3.12
 ```
+
+В папке проекта создайте и активируйте окружение:
+
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+```
+
+Программа использует NLI-модель на CPU. Установите CPU-сборку PyTorch,
+затем остальные зависимости:
+
+```bash
+python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r requirements.txt
+```
+
+Проверьте, что библиотеки доступны в выбранном окружении:
+
+```bash
+python -c "import torch, transformers; print('Зависимости NLI доступны')"
+```
+
+При открытии нового терминала снова активируйте окружение командой
+`source .venv/bin/activate` из папки проекта.
 
 ## Запуск
 
